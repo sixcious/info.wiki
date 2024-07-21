@@ -1,4 +1,4 @@
-Sorry for the inconvenience!
+**Sorry for the inconvenience.**
 
 If you're seeing view this page, you might have run into an error with the app.
 
