@@ -1,6 +1,6 @@
 **Sorry for the inconvenience.**
 
-If you're seeing view this page, you might have run into an error with the app.
+If you're seeing this page, you might have run into an error with the app.
 
 This can be caused by a variety of issues, but one possible reason is that you may have tried installing it in a private or incognito window. Please try the solution below, and if that doesn't work, you can also try uninstalling and re-installing it again. You can also open an issue using one of the links below and I'll reply to you as soon as I can with a fix.
 
