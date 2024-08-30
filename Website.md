@@ -1,1 +1,1 @@
-Sixcious is right here on GitHub.
+Thank you so much for your interest in Special! I'm currently setting things up, so please check back again soon! ❤️ 
