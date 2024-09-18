@@ -8,6 +8,9 @@ This can be caused by a variety of issues, but one possible reason is that you m
 - [Infy Scroll](https://github.com/sixcious/infy-scroll/issues)
 - [URL Incrementer](https://github.com/sixcious/url-incrementer/issues)
 - [Downloadyze](https://github.com/sixcious/downloadyze/issues)
+- [ElemPick](https://github.com/sixcious/elempick/issues)
+- [URL Increment Button](https://github.com/sixcious/url-increment-button/issues)
+- [URL Decrement Button](https://github.com/sixcious/url-decrement-button/issues)
 
 ### Private or Incognito Window Fix
 To make it work in Private or Incognito Windows, you'll want to go to your Browser's Extension Options. The steps differ depending on the browser you are using:
