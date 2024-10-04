@@ -26,7 +26,7 @@ To fix storage or data issues, you can try reseting your data normally:
 If the Options screen is blank or non-functional and you are unable to reset your data normally, try the following:
 1. **Right Click > Inspect** anywhere on the Options screen to open up your browser's DevTools
 2. Click on **Console** tab
-3. Enter the following command: `Options.resetData();`
+3. In the Console, type and enter the following command: `Options.resetData();`
 4. If successful, the data should be reset and you can try refreshing the page to see if the Options screen is functional again
 5. If you are relying on optional data like Databases in Infy Scroll, go to the DATABASES section and re-download them
 
