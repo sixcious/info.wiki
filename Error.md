@@ -19,11 +19,10 @@ As a last resort, you can try uninstalling and reinstalling it again, although t
 - [URL Decrement Button](https://github.com/sixcious/url-decrement-button/issues)
 
 ### Storage Data Fix
-To fix storage or data issues, you can try reseting your data (OPTIONS > DATA).
-
+To fix storage or data issues, you can try reseting your data normally:
 1. Go to the Options Screen; if you notice a lot of empty or blank settings, you likely have missing or corrupt data
-2. If you are able to, click on the DATA section in the navigation menu
-3. Click the Reset Data Button and then click YES to reset your data
+2. If you are able to, click on the **DATA** section in the navigation menu
+3. Click the **Reset Data Button** and then click **YES** to reset your data
 
 If the Options screen is blank or non-functional and you are unable to reset your data normally, try the following:
 1. **Right Click > Inspect** anywhere on the Options screen to open up your browser's DevTools
