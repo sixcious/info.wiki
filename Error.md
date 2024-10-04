@@ -5,10 +5,9 @@ If you're seeing this page, you might have run into an error with the app.
 This can be caused by a variety of issues, here are some possible reasons and solutions that can fix them:
 1. Your storage data somehow got reset or corrupted and needs to be reset. [Solution](#storage-data-fix)
 2. You may have tried installing it in a private or incognito window and it doesn't yet have permission to run in that context. [Solution](#private-window-fix)
+3. As a last resort, you can try uninstalling and reinstalling it again, although this will definitely clear/reset your data.
 
 If none of these solutions work, you can also open an issue using one of the links below and I'll reply to you as soon as I can with a fix.
-
-As a last resort, you can try uninstalling and reinstalling it again, although this will definitely clear/reset your data.
 
 ### Report an Issue 
 - [Infy Scroll](https://github.com/sixcious/infy-scroll/issues)
